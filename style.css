@@ -20,15 +20,16 @@ html {
   scroll-behavior: smooth;
 }
 
+
 body {
   margin: 0;
   padding: 0;
   background: var(--background);
   color: var(--text);
-  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
-  font-size: 15px;
-  line-height: 1.8;
-  letter-spacing: -0.02em;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 14px;
+  line-height: 1.9;
+  letter-spacing: 0;
 }
 
 
@@ -44,12 +45,13 @@ header {
 }
 
 h1 {
-  margin: 0 0 8px;
-  font-size: clamp(36px, 6vw, 64px);
-  font-weight: 800;
-  letter-spacing: -0.065em;
-  line-height: 1.05;
+  margin: 0 0 10px;
+  font-size: clamp(38px, 5vw, 54px);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 1.15;
 }
+
 
 .subtitle {
   margin: 0;
