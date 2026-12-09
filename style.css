@@ -1,0 +1,123 @@
+
+/* Mieko Shiomi — Musical Works Catalogue */
+
+:root {
+  --background: #fffaff;
+  --text: #292329;
+  --muted: #817681;
+  --line: #e8dfe8;
+  --accent: #a77c9d;
+
+  --content-width: 880px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: "Space Grotesk", "Helvetica Neue", sans-serif;
+  font-size: 15px;
+  line-height: 1.8;
+  letter-spacing: 0.015em;
+}
+
+.page {
+  width: min(var(--content-width), calc(100% - 48px));
+  margin: 0 auto;
+  padding: 88px 0 100px;
+  text-align: left;
+}
+
+header {
+  margin-bottom: 76px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: clamp(30px, 5vw, 46px);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+}
+
+main {
+  max-width: 720px;
+}
+
+.intro {
+  margin-bottom: 64px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+h2 {
+  margin: 0 0 24px;
+  font-size: 17px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+
+h3 {
+  margin: 40px 0 16px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+p {
+  margin: 0 0 20px;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+hr {
+  margin: 48px 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+footer {
+  margin-top: 100px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 600px) {
+  .page {
+    width: calc(100% - 40px);
+    padding-top: 56px;
+    padding-bottom: 64px;
+  }
+
+  header {
+    margin-bottom: 56px;
+  }
+
+  .intro {
+    margin-bottom: 48px;
+  }
+}
