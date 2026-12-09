@@ -1,12 +1,13 @@
 
 /* Mieko Shiomi — Musical Works Catalogue */
 
+
 :root {
-  --background: #fffaff;
-  --text: #292329;
-  --muted: #817681;
-  --line: #e8dfe8;
-  --accent: #a77c9d;
+  --background: #f1eee7;
+  --text: #171717;
+  --muted: #77736e;
+  --line: #d8d3ca;
+  --accent: #55514c;
 
   --content-width: 880px;
 }
@@ -24,11 +25,12 @@ body {
   padding: 0;
   background: var(--background);
   color: var(--text);
-  font-family: "Space Grotesk", "Helvetica Neue", sans-serif;
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
   font-size: 15px;
   line-height: 1.8;
-  letter-spacing: 0.015em;
+  letter-spacing: -0.02em;
 }
+
 
 .page {
   width: min(var(--content-width), calc(100% - 48px));
