@@ -53,21 +53,8 @@ h1 {
 }
 
 
-.subtitle {
-  margin: 0;
-  color: var(--muted);
-  font-size: 12px;
-  letter-spacing: 0.16em;
-}
-
 main {
   max-width: 720px;
-}
-
-.intro {
-  margin-bottom: 64px;
-  color: var(--muted);
-  font-size: 14px;
 }
 
 h2 {
@@ -108,45 +95,6 @@ footer {
   letter-spacing: 0.04em;
 }
 
-.work {
-  padding: 24px 0;
-  border-bottom: 1px solid var(--line);
-}
-
-.work-title {
-  margin-bottom: 12px;
-}
-
-.title-ja {
-  margin: 0;
-  font-size: 15px;
-  font-weight: 500;
-}
-
-.title-en {
-  margin: 0;
-  font-size: 14px;
-  font-weight: 400;
-  color: var(--muted);
-}
-
-.work-meta {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 20px;
-  font-size: 12px;
-  color: var(--muted);
-}
-
-.ensemble {
-  text-align: left;
-}
-
-.year {
-  text-align: right;
-  white-space: nowrap;
-}
 
 @media (max-width: 600px) {
   .page {
