@@ -3,7 +3,7 @@
 
 
 :root {
-  --background: #FAFAF8;
+  --background: #FFFFFF;
   --text: #171717;
   --muted: #77736e;
   --line: #d8d3ca;
@@ -44,7 +44,7 @@ header {
 
 h1 {
   margin: 0 0 10px;
-  font-size: 44px;
+  font-size: clamp(27px, 5vw, 54px);
   font-weight: 700;
   letter-spacing: -0.045em;
   line-height: 1.15;
