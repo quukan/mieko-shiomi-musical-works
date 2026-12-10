@@ -8,8 +8,7 @@
   --muted: #77736e;
   --line: #d8d3ca;
   --accent: #55514c;
-
-  --content-width: 880px;
+  --content-width: 1100px;
 }
 
 * {
@@ -46,7 +45,7 @@ header {
 
 h1 {
   margin: 0 0 10px;
-  font-size: clamp(38px, 5vw, 54px);
+  font-size: clamp(27px, 5vw, 54px);
   font-weight: 700;
   letter-spacing: -0.045em;
   line-height: 1.15;
